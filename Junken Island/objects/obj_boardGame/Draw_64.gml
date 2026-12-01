@@ -38,3 +38,12 @@ if(debug) {
 	draw_text(display_get_gui_width()/2,display_get_gui_height()/20,
 	"Global Speed Factor: "+string(global.speedMult));
 }
+
+if(showBoardUI){
+	draw_set_color(c_black);
+	draw_rectangle(display_get_gui_width()/2-100,30,display_get_gui_width()/2 +100,70,false)
+	draw_set_halign(fa_center);
+	draw_set_color(c_white);
+	draw_text(display_get_gui_width()/2,50,
+	"Player: "+string(global.playerTurn)+"'s Turn");
+}
