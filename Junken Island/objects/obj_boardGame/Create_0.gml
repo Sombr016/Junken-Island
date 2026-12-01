@@ -65,6 +65,15 @@ global.playerColors = [c_green,c_gray,c_white,c_red];
 
 global.playerWeights = array_create(players,[0.34,0.33,0.33]);
 
+global.playerWeights[1] = [0.2,0.6,0.2]
+
+global.playerWeights[2] = [0.6,0.2,0.2]
+
+global.playerWeights[3] = [0.2,0.2,0.6]
+
+global.playerLearningRate = array_create(players,0.05);
+
+
 //Sets the default player weights for each player. 
 //W[0] -> Rock W[1] -> Paper W[2] -> Scissors
 
