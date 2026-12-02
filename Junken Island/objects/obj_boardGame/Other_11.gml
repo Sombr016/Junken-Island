@@ -33,6 +33,7 @@ if(doOverlapCheck) {
 						show_debug_message("obj_boardGame: UE[1] Line 26: RPSPlayers are: "+string(global.RPSPlayers[0])+" "+string(global.RPSPlayers[1]));
 						alarm[2] = goingToBRTimer*(1/global.speedMult);
 						//Goes through each player object and sets a flag to check if they are a human-controlled object.
+						audio_play_sound(snd_battle, 1, false)
 						for (var p = 0; p < instance_number(obj_playerBase); ++p)
 							{
 							    playersRef = instance_find(obj_playerBase,p);

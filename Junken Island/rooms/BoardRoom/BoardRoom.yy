@@ -17,6 +17,7 @@
     {"name":"inst_43548028","path":"rooms/BoardRoom/BoardRoom.yy",},
     {"name":"inst_1A737F6","path":"rooms/BoardRoom/BoardRoom.yy",},
     {"name":"inst_3F568ECB","path":"rooms/BoardRoom/BoardRoom.yy",},
+    {"name":"inst_525774E1","path":"rooms/BoardRoom/BoardRoom.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -33,6 +34,7 @@
         {"$GMRInstance":"v4","%Name":"inst_43548028","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_43548028","objectId":{"name":"obj_gate3","path":"objects/obj_gate3/obj_gate3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1909.0,"y":588.0,},
         {"$GMRInstance":"v4","%Name":"inst_1A737F6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A737F6","objectId":{"name":"obj_itemInventory","path":"objects/obj_itemInventory/obj_itemInventory.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":45.0,"y":139.0,},
         {"$GMRInstance":"v4","%Name":"inst_3F568ECB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3F568ECB","objectId":{"name":"obj_TESTaddItem","path":"objects/obj_TESTaddItem/obj_TESTaddItem.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-32.0,"y":1360.0,},
+        {"$GMRInstance":"v4","%Name":"inst_525774E1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_525774E1","objectId":{"name":"obj_boardMusic","path":"objects/obj_boardMusic/obj_boardMusic.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":704.0,"y":864.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":125,"SerialiseWidth":125,"TileCompressedData":[
           -5254,-2147483648,52,50,51,51,55,50,51,51,55,50,51,51,55,50,51,51,55,50,51,51,55,50,51,51,55,50,51,51,
