@@ -41,7 +41,7 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"doOverlapCheck","filters":[],"listItems":[],"multiselect":false,"name":"doOverlapCheck","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
-    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"boardPathReference","filters":[
         "GMPath",
       ],"listItems":[],"multiselect":false,"name":"boardPathReference","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"BoardPath2","path":"paths/BoardPath2/BoardPath2.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"BoardPath2","varType":5,},

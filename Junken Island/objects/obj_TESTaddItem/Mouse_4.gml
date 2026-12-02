@@ -1,0 +1,1 @@
+scr_addItemToInventory(global.playerTurn,irandom_range(0,3));
