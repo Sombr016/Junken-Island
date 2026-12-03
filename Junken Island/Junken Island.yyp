@@ -129,6 +129,7 @@
     {"id":{"name":"spr_fighting_paper","path":"sprites/spr_fighting_paper/spr_fighting_paper.yy",},},
     {"id":{"name":"spr_fighting_rock","path":"sprites/spr_fighting_rock/spr_fighting_rock.yy",},},
     {"id":{"name":"spr_fighting_scissors","path":"sprites/spr_fighting_scissors/spr_fighting_scissors.yy",},},
+    {"id":{"name":"spr_gate_open","path":"sprites/spr_gate_open/spr_gate_open.yy",},},
     {"id":{"name":"spr_heartempty","path":"sprites/spr_heartempty/spr_heartempty.yy",},},
     {"id":{"name":"spr_heartfull","path":"sprites/spr_heartfull/spr_heartfull.yy",},},
     {"id":{"name":"spr_islandBackground","path":"sprites/spr_islandBackground/spr_islandBackground.yy",},},
