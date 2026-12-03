@@ -47,7 +47,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Junken Island",
   "resources":[
@@ -69,6 +69,7 @@
     {"id":{"name":"obj_loadgame","path":"objects/obj_loadgame/obj_loadgame.yy",},},
     {"id":{"name":"obj_menuMusic","path":"objects/obj_menuMusic/obj_menuMusic.yy",},},
     {"id":{"name":"obj_Paper","path":"objects/obj_Paper/obj_Paper.yy",},},
+    {"id":{"name":"obj_parentButton","path":"objects/obj_parentButton/obj_parentButton.yy",},},
     {"id":{"name":"obj_parentRPSBtn","path":"objects/obj_parentRPSBtn/obj_parentRPSBtn.yy",},},
     {"id":{"name":"obj_player1","path":"objects/obj_player1/obj_player1.yy",},},
     {"id":{"name":"obj_player2","path":"objects/obj_player2/obj_player2.yy",},},
@@ -99,6 +100,10 @@
     {"id":{"name":"scr_isPlayerAtGate","path":"scripts/scr_isPlayerAtGate/scr_isPlayerAtGate.yy",},},
     {"id":{"name":"scr_movePlayerBack","path":"scripts/scr_movePlayerBack/scr_movePlayerBack.yy",},},
     {"id":{"name":"scr_useItem","path":"scripts/scr_useItem/scr_useItem.yy",},},
+    {"id":{"name":"shd_default","path":"shaders/shd_default/shd_default.yy",},},
+    {"id":{"name":"shd_grayscale","path":"shaders/shd_grayscale/shd_grayscale.yy",},},
+    {"id":{"name":"shd_green","path":"shaders/shd_green/shd_green.yy",},},
+    {"id":{"name":"shd_red","path":"shaders/shd_red/shd_red.yy",},},
     {"id":{"name":"BOLT___wood_4","path":"sounds/BOLT___wood_4/BOLT___wood_4.yy",},},
     {"id":{"name":"snd_battle","path":"sounds/snd_battle/snd_battle.yy",},},
     {"id":{"name":"snd_battleMusic","path":"sounds/snd_battleMusic/snd_battleMusic.yy",},},
