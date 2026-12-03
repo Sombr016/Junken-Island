@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_board_scissors",
-    "path":"sprites/spr_board_scissors/spr_board_scissors.yy",
+    "name":"spr_fighting_scissors",
+    "path":"sprites/spr_fighting_scissors/spr_fighting_scissors.yy",
   },
   "spriteMaskId":null,
   "visible":true,

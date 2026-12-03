@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_board_paper",
-    "path":"sprites/spr_board_paper/spr_board_paper.yy",
+    "name":"spr_fighting_paper",
+    "path":"sprites/spr_fighting_paper/spr_fighting_paper.yy",
   },
   "spriteMaskId":null,
   "visible":true,
