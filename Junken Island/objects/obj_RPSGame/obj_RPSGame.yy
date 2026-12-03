@@ -46,6 +46,8 @@
     {"$GMObjectProperty":"v2","%Name":"backToBoardTimer","filters":[],"listItems":[],"multiselect":false,"name":"backToBoardTimer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"50","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"tilePositionsToMoveBack","filters":[],"listItems":[],"multiselect":false,"name":"tilePositionsToMoveBack","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"3","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"startGameAgainTimer","filters":[],"listItems":[],"multiselect":false,"name":"startGameAgainTimer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"120","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"p1Shader","filters":[],"listItems":[],"multiselect":false,"name":"p1Shader","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"shd_default","path":"shaders/shd_default/shd_default.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"shd_default","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"p2Shader","filters":[],"listItems":[],"multiselect":false,"name":"p2Shader","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"shd_default","path":"shaders/shd_default/shd_default.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"shd_default","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

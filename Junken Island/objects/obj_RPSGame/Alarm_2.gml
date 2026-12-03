@@ -3,13 +3,39 @@
 //Checks to see who has won the round.
 
 
-if RPSDecisions[0] == "Rock" && RPSDecisions[1] == "Scissors" { playersHealth[1]--; }
-if RPSDecisions[0] == "Paper" && RPSDecisions[1] == "Rock" { playersHealth[1]--; }
-if RPSDecisions[0] == "Scissors" && RPSDecisions[1] == "Paper" { playersHealth[1]--; }
+if RPSDecisions[0] == "Rock" && RPSDecisions[1] == "Scissors" { 
+	playersHealth[1]--; 
+	
+	
+}
+if RPSDecisions[0] == "Paper" && RPSDecisions[1] == "Rock" { 
 
-if RPSDecisions[1] == "Rock" && RPSDecisions[0] == "Scissors" { playersHealth[0]--; }
-if RPSDecisions[1] == "Paper" && RPSDecisions[0] == "Rock" { playersHealth[0]--; }
-if RPSDecisions[1] == "Scissors" && RPSDecisions[0] == "Paper" { playersHealth[0]--; }
+	playersHealth[1]--; 
+
+	
+	}
+if RPSDecisions[0] == "Scissors" && RPSDecisions[1] == "Paper" { 
+	playersHealth[1]--; 
+	
+	
+	}
+
+if RPSDecisions[1] == "Rock" && RPSDecisions[0] == "Scissors" { 
+	playersHealth[0]--; 
+	p2Shader = shd_green
+	p1Shader = shd_red;
+	
+	}
+if RPSDecisions[1] == "Paper" && RPSDecisions[0] == "Rock" { 
+	playersHealth[0]--; 
+
+	
+	}
+if RPSDecisions[1] == "Scissors" && RPSDecisions[0] == "Paper" { 
+	playersHealth[0]--; 
+
+	
+	}
 
 //If player1's health reaches zero, then stop the RPS game, move back the player a set amount of tiles, and start the transition alarm (alarm[4])
 //between the two different boards (RPSFightRoom->BoardGame)

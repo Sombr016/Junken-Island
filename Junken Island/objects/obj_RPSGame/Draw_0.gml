@@ -3,26 +3,38 @@
 if(RPSDecisions[0] != "Nothing" && revealDecisions) {
 	switch RPSDecisions[0]{
 		case "Rock":
+			shader_set(p1Shader)
 			draw_sprite(spr_rock, 0, playerPosition[0][0], playerPosition[0][1]-30)
+			shader_reset()
 		break;
 		case "Paper":
+			shader_set(p1Shader)
 			draw_sprite(spr_paper, 0, playerPosition[0][0], playerPosition[0][1]-30)
+			shader_reset()
 		break;
 		case "Scissors":
+			shader_set(p1Shader)
 			draw_sprite(spr_scissors, 0, playerPosition[0][0], playerPosition[0][1]-30)
+			shader_reset()
 		break;
 	}
 }
 if(RPSDecisions[1] != "Nothing" && revealDecisions) {
 	switch RPSDecisions[1]{
 		case "Rock":
+			shader_set(p2Shader)
 			draw_sprite(spr_rock, 0, playerPosition[1][0], playerPosition[1][1]-30)
+			shader_reset()
 		break;
 		case "Paper":
+			shader_set(p2Shader)
 			draw_sprite(spr_paper, 0, playerPosition[1][0], playerPosition[1][1]-30)
+			shader_reset()
 		break;
 		case "Scissors":
+			shader_set(p2Shader)
 			draw_sprite(spr_scissors, 0, playerPosition[1][0], playerPosition[1][1]-30)
+			shader_reset()
 		break;
 	}
 }

@@ -12,8 +12,8 @@
     "path":"folders/Objects/Buttons/MainMenu.yy",
   },
   "parentObjectId":{
-    "name":"Object28",
-    "path":"objects/Object28/Object28.yy",
+    "name":"obj_parentButton",
+    "path":"objects/obj_parentButton/obj_parentButton.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
