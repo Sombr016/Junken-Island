@@ -47,11 +47,13 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Junken Island",
   "resources":[
     {"id":{"name":"ButtonFont","path":"fonts/ButtonFont/ButtonFont.yy",},},
+    {"id":{"name":"ItemDescriptionFont","path":"fonts/ItemDescriptionFont/ItemDescriptionFont.yy",},},
+    {"id":{"name":"ItemTitleFont","path":"fonts/ItemTitleFont/ItemTitleFont.yy",},},
     {"id":{"name":"TurnTextFont","path":"fonts/TurnTextFont/TurnTextFont.yy",},},
     {"id":{"name":"obj_battleMusic","path":"objects/obj_battleMusic/obj_battleMusic.yy",},},
     {"id":{"name":"obj_boardGame","path":"objects/obj_boardGame/obj_boardGame.yy",},},
@@ -96,6 +98,7 @@
     {"id":{"name":"scr_CalculateDecision","path":"scripts/scr_CalculateDecision/scr_CalculateDecision.yy",},},
     {"id":{"name":"scr_isPlayerAtGate","path":"scripts/scr_isPlayerAtGate/scr_isPlayerAtGate.yy",},},
     {"id":{"name":"scr_movePlayerBack","path":"scripts/scr_movePlayerBack/scr_movePlayerBack.yy",},},
+    {"id":{"name":"scr_useItem","path":"scripts/scr_useItem/scr_useItem.yy",},},
     {"id":{"name":"BOLT___wood_4","path":"sounds/BOLT___wood_4/BOLT___wood_4.yy",},},
     {"id":{"name":"snd_battle","path":"sounds/snd_battle/snd_battle.yy",},},
     {"id":{"name":"snd_battleMusic","path":"sounds/snd_battleMusic/snd_battleMusic.yy",},},

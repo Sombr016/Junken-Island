@@ -83,9 +83,13 @@ global.playerLearningRate = array_create(players,0.05);
 #region Global Item Variables.
 
 global.isNextDieWeighed = false; //A flag to check if the next die is Weighed.
-global.nextDieWeights = [0,0,0,0,0.5,0.5]; //The weights for the next die, if it's Weighed.
 
 global.nextDieFaces = 6; //A global flag to indicate the amount of faces for the next die.
+
+global.whosCursed = [false,false,false,false];
+global.cursedWeights = [0.5,0.3,0.2,0,0,0];
+
+global.weighedDieWeights = [0,0,0,0.5,0.3,0.2];
 
 
 #endregion

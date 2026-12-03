@@ -21,17 +21,33 @@ if(global.playerTurn == playerNumber && global.turnReady && isPlayerReady && tur
 			diceRef = instance_create_layer(x,y-40,"Instances", obj_dice,
 			{
 				isWeighed: true,
-				weights: [global.nextDieWeights[0],
-				global.nextDieWeights[1],
-				global.nextDieWeights[2],
-				global.nextDieWeights[3],
-				global.nextDieWeights[4],
-				global.nextDieWeights[5]]
+				weights: [global.weighedDieWeights[0],
+				global.weighedDieWeights[1],
+				global.weighedDieWeights[2],
+				global.weighedDieWeights[3],
+				global.weighedDieWeights[4],
+				global.weighedDieWeights[5]]
 			});
 			diceRef.scale = 0.9;
 			diceRef.spinFinal = false;
 			diceRef.playerReference = self;
 			
+		}
+		else if(global.whosCursed[playerNumber-1]) {
+			global.whosCursed[playerNumber-1] = false;
+			diceRef = instance_create_layer(x,y-40,"Instances", obj_dice,
+			{
+				isWeighed: true,
+				weights: [global.cursedWeights[0],
+				global.cursedWeights[1],
+				global.cursedWeights[2],
+				global.cursedWeights[3],
+				global.cursedWeights[4],
+				global.cursedWeights[5]]
+			});
+			diceRef.scale = 0.9;
+			diceRef.spinFinal = false;
+			diceRef.playerReference = self;
 		}
 		else {
 			diceRef = instance_create_layer(x,y-40,"Instances",obj_dice);

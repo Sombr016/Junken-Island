@@ -28,7 +28,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varDescription":"This is the debug value for the obj_TESTaddItem object. If this flag is disabled, then this instance will cease to exist.","varFriendlyName":"Debug Value","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varDescription":"This is the debug value for the obj_TESTaddItem object. If this flag is disabled, then this instance will cease to exist.","varFriendlyName":"Debug Value","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

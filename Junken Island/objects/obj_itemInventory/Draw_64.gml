@@ -1,75 +1,93 @@
-if(debug) {
+///@description Draws the Inventory in a text format.
+if(showInventory) {
 	draw_set_halign(fa_left);
 	draw_set_color(c_white);
-	switch(global.playerTurn) {
-		case 1:
-			if(ds_list_size(player1Inventory) > 0) {
-				draw_set_alpha(0.2)
-				draw_set_color(c_green)
-				draw_rectangle(10,(display_get_gui_height()/3 - 10),700,(display_get_gui_height()/3 + ds_list_size(player1Inventory)*40),false)
-				draw_set_alpha(1)
-				draw_set_color(c_white);
-				for(var i = 0; i < ds_list_size(player1Inventory); i++) {
-					draw_text(10,display_get_gui_height()/3+(i*40),
-					string(ds_list_find_value(player1Inventory,i).name)
-					);
-					draw_text_transformed(50,display_get_gui_height()/3+(i*40)+20,
-					string(ds_list_find_value(player1Inventory,i).description),
-					0.75,0.75,0);
-				}
-			}
-			break;
-		case 2:
-			if(ds_list_size(player2Inventory) > 0) {
-				draw_set_alpha(0.2)
-				draw_set_color(c_white)
-				draw_rectangle(10,(display_get_gui_height()/3 - 10),700,(display_get_gui_height()/3 + ds_list_size(player2Inventory)*40),false)
-				draw_set_alpha(1)
-				draw_set_color(c_white);
-				for(var i = 0; i < ds_list_size(player2Inventory); i++) {
-					draw_text(10,display_get_gui_height()/3+(i*40),
-					string(ds_list_find_value(player2Inventory,i).name)
-					);
-					draw_text_transformed(50,display_get_gui_height()/3+(i*40)+20,
-					string(ds_list_find_value(player2Inventory,i).description),
-					0.75,0.75,0);
-				}
-			}
-			break;
-		case 3:
-			if(ds_list_size(player3Inventory) > 0) {
-				draw_set_alpha(0.2)
-				draw_set_color(c_gray)
-				draw_rectangle(10,(display_get_gui_height()/3 - 10),700,(display_get_gui_height()/3 + ds_list_size(player3Inventory)*40),false)
-				draw_set_alpha(1)
-				draw_set_color(c_white);
-				for(var i = 0; i < ds_list_size(player3Inventory); i++) {
-					draw_text(10,display_get_gui_height()/3+(i*40),
-					string(ds_list_find_value(player3Inventory,i).name)
-					);
-					draw_text_transformed(50,display_get_gui_height()/3+(i*40)+20,
-					string(ds_list_find_value(player3Inventory,i).description),
-					0.75,0.75,0);
-				}
-			}
-			break;
-		case 4:
-			if(ds_list_size(player4Inventory) > 0) {
-				draw_set_alpha(0.2)
-				draw_set_color(c_red)
-				draw_rectangle(10,(display_get_gui_height()/3 - 10),700,(display_get_gui_height()/3 + ds_list_size(player4Inventory)*40),false)
-				draw_set_alpha(1)
-				draw_set_color(c_white);
-				for(var i = 0; i < ds_list_size(player4Inventory); i++) {
-					draw_text(10,display_get_gui_height()/3+(i*40),
-					string(ds_list_find_value(player4Inventory,i).name)
-					);
-					draw_text_transformed(50,display_get_gui_height()/3+(i*40)+20,
-					string(ds_list_find_value(player4Inventory,i).description),
-					0.75,0.75,0);
-				}
-			}
-			break;
+	//Displays all items in the current player's inventory.
+	if(ds_list_size(currentPlayerInventory) > 0) {
+		//Draws inventory background.
+		draw_set_alpha(0.2)
+		draw_set_color(c_green)
+		draw_rectangle(debugTextX,(debugTextY - 10),700,(debugTextY + ds_list_size(currentPlayerInventory)*spaceBetweenText),false)
+		draw_set_alpha(1)
+		draw_set_color(c_white);
+		
+		//Draws text for all inventory items.
+		for(var i = 0; i < ds_list_size(currentPlayerInventory); i++) {
 			
+			var prevFont = draw_get_font();
+			draw_set_font(itemTitleFont);
+			
+			//If current item is the hovered item, change color.
+			if(hoveredItem == i){
+				if(confirmUseItem < 1) {
+					//If item isn't currently being used, set to hovered color.
+					draw_set_color(hoveredItemColor); 
+				}
+				else {
+					//If item is currently being used, set to useItemColor.
+					draw_set_color(useItemColor);
+				}
+			}
+			
+			draw_text(debugTextX,debugTextY+(i*spaceBetweenText),
+			string(ds_list_find_value(currentPlayerInventory,i).name)
+			);
+			
+			if(hoveredItem == i and confirmUseItem > 0 and GUIErrorMessage == "") {
+				//Displaying confirmation text.
+				//If this item doesn't target other players, run this.
+				if(!ds_list_find_value(currentPlayerInventory,hoveredItem).targetsOthers) {
+					if(confirmUseItem < 2) {
+						draw_set_color(c_white);
+					}
+					else {
+						draw_set_color(c_green)
+					}
+					draw_text_transformed(debugTextX + 300, debugTextY+(i*spaceBetweenText),
+					"Confirm using this item?",0.75,0.75,0);
+					targetedPlayer = 1;
+					draw_set_color(useItemColor);
+				}
+				//If this item does target other players, run this.
+				else {
+					if(confirmUseItem < 2) {
+						draw_set_color(c_white);
+					}
+					else {
+						draw_set_color(c_green)
+					}
+					if(targetedPlayer == global.playerTurn && confirmUseItem == 2) {
+						draw_set_color(c_red)
+						draw_text_transformed(debugTextX + 300, debugTextY+(i*spaceBetweenText),
+						"Targetting self! Continue?",0.75,0.75,0);
+						draw_set_color(useItemColor);
+					}
+					else {
+						draw_text_transformed(debugTextX + 300, debugTextY+(i*spaceBetweenText),
+						"Target which player? Player "+string(targetedPlayer),0.75,0.75,0);
+						var highestTilePosition = 0;
+						draw_set_color(useItemColor);
+					}
+				}
+			}
+			//If an error message needs to be displayed, then display the error.
+			else if (hoveredItem == i and GUIErrorMessage != "") {
+				draw_set_color(c_red)
+				draw_text_transformed(debugTextX + 300, debugTextY+(i*spaceBetweenText),
+				GUIErrorMessage,0.75,0.75,0);
+				targetedPlayer = 1;
+				confirmUseItem = 0;
+				draw_set_color(hoveredItemColor);
+			}
+			draw_set_font(itemDescriptionFont);
+			draw_text_transformed(debugTextX+40,debugTextY+(i*spaceBetweenText)+spaceBetweenText*0.4,
+			string(ds_list_find_value(currentPlayerInventory,i).description),
+			itemDescriptionScale,itemDescriptionScale,0);
+			draw_set_color(c_white);
+			draw_set_font(prevFont);
+		}
+	}
+	else {
+		draw_text(debugTextX,debugTextY,"No items in inventory.");
 	}
 }

@@ -5,7 +5,7 @@ if(positionsToMove != 0) {
 		playerBoardPosition = clamp(playerBoardPosition,0,global.numberOfSquares);
 		//show_debug_message(desiredPosition);
 		//show_debug_message(playerBoardPosition);
-		//targetX = path_get_point_x(pathReference,playerBoardPosition);
+		//5targetX = path_get_point_x(pathReference,playerBoardPosition);
 		//targetY = path_get_point_y(pathReference,playerBoardPosition);
 		x = path_get_point_x(pathReference,playerBoardPosition);
 		y = path_get_point_y(pathReference,playerBoardPosition);
