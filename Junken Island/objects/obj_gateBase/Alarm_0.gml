@@ -2,4 +2,4 @@
 
 //This flags the gate as open.
 
-global.gatesActive[gateNumber-1] = false;
+currGateState = gateState.open;

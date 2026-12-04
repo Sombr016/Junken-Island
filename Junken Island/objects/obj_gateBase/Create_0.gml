@@ -16,3 +16,5 @@ enum gateState {
 }
 
 currGateState = gateState.closed;
+
+image_angle = directionvar;

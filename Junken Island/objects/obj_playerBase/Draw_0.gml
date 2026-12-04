@@ -6,4 +6,6 @@ if(debug) {
 }
 
 //Text for player number. Affected by player_color;
+draw_set_valign(fa_top);
+draw_set_halign(fa_left);
 draw_text_transformed_colour(x,y+20,playerNumber,1.5,1.5,0,player_color,player_color,player_color,player_color,1);

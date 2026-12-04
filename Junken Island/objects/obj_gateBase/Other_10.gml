@@ -3,15 +3,16 @@
 //So we roll the dice, see where they may fall
 
 var finalRoll = 0;
-if(diceRef == noone) {
+if(diceRef == noone && currGateState == gateState.closed) {
 		//Create a dice reference, scale it, and set spinFinal to false.
 		diceRef = instance_create_layer(x-sprite_width,y-sprite_height-30,"Instances",obj_dice,
 		{
 			faces : gateDieFaces,
 			//isWeighed : true, //If you want to weigh the dice.
 			//weights : [0.4,0.4,0.2,0,0,0]
+			diceSprite : spr_gateDice
 		});
-		diceRef.scale = 1;
+		diceRef.scale = 0.6;
 		diceRef.spinFinal = false;
 		if(debug) {
 			show_debug_message("Gate UE[0]: DiceRef is now created.");
@@ -26,14 +27,14 @@ else {
 			making it so they cannot move past the gate. After that, it calls obj_boardGame to start 
 			the next turn.
 	*/
-	if(diceRef.spinFinal) {
+	if(diceRef != noone and diceRef.spinFinal) {
 		show_debug_message(diceRef);
 		finalRoll = diceRef.diceValue;
 		if(debug) {show_debug_message("obj_gateBase UE[0]: DiceValue = "+string(diceRef.diceValue));}
 		diceRef.alarm[1] = dicePersistenceTimer*(1/global.speedMult);
 		diceRef = noone;
-		if(finalRoll >= gateRollSucceed && alarm[0] < 0) {
-			alarm[0] = 30;
+		if(finalRoll >= gateRollSucceed) {
+			currGateState = gateState.opening;
 		}
 		else {
 			show_debug_message(string(playerCallingRef));

@@ -5,8 +5,8 @@ if(showInventory) {
 	//Displays all items in the current player's inventory.
 	if(ds_list_size(currentPlayerInventory) > 0) {
 		//Draws inventory background.
-		draw_set_alpha(0.2)
-		draw_set_color(c_green)
+		draw_set_alpha(inventoryBackgroundOpacity)
+		draw_set_color(inventoryBackgroundColor)
 		draw_rectangle(debugTextX,(debugTextY - 10),700,(debugTextY + ds_list_size(currentPlayerInventory)*spaceBetweenText),false)
 		draw_set_alpha(1)
 		draw_set_color(c_white);

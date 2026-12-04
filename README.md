@@ -79,6 +79,12 @@ menu buttons: https://napoassets.itch.io/pause-menu-woodonly-images
 
 Heart Sprites: https://nandita-b.itch.io/minimal-pixel-heart-ui-pack-health-icons
 
+Dice Roll Sprites: https://kicked-in-teeth.itch.io/dice-roll
+
+Spring Board Sprite: https://www.vecteezy.com/vector-art/49322925-springboard-game-pixel
+
+Wind Gust Sprite: https://nyknck.itch.io/wind
+
 ### Sounds
 Hover sound : https://bolttracks.itch.io/taktile
 

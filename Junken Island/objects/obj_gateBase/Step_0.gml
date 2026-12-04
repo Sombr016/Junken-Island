@@ -6,10 +6,15 @@ y = path_get_point_y(boardPathReference,gatePosition);
 //If the gate isn't active, then make it semitransparent. This will be changed to an actual
 //	animation later.
 if(!global.gatesActive[gateNumber-1]) {
-	image_alpha = 0.1;
+	switch (currGateState) {
+		case gateState.closed:
+			currGateState = gateState.opening;
+	}
+	//image_alpha = 0.1;
 }
 else {
-	image_alpha = 0.9;
+	//currGateState = gateState.closed;
+	//image_alpha = 0.9;
 }
 
 //If a player is calling the gate and the gate is active, then trigger UE[0].

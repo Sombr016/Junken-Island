@@ -6,6 +6,7 @@
 //Save the game.
 if(alarm[0] < 0 and alarm[2] < 0 and alarm[3] < 0) {
 	Load_game();
+	itemsPreGenerated = true;
 	stopTurns = false;
 	global.turnReady = true;
 	gameWon = false;

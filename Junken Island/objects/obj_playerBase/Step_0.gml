@@ -17,6 +17,7 @@ if(positionsToMove != 0) {
 		positionsToMove -= sign(positionsToMove);
 		global.playerTilePositions[playerNumber-1] = playerBoardPosition;
 		if(positionsToMove == 0) {
+			event_user(2);
 			if(instance_exists(obj_boardGame)) {
 				obj_boardGame.turnRequested = true;
 			}

@@ -14,6 +14,7 @@ image_speed = 0;
 //See UE[0].
 event_user(0);
 
+sprite_index = diceSprite;
 
 
 //How fast/slow the spin speed degrades. Higher the value -> Slower the slowdown.

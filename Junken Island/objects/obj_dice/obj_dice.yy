@@ -40,6 +40,9 @@
     {"$GMObjectProperty":"v2","%Name":"slowDownThreshold","filters":[],"listItems":[],"multiselect":false,"name":"slowDownThreshold","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.1","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"isWeighed","filters":[],"listItems":[],"multiselect":false,"name":"isWeighed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"weights","filters":[],"listItems":[],"multiselect":false,"name":"weights","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"array_create(faces,1/faces);","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"diceSprite","filters":[
+        "GMSprite",
+      ],"listItems":[],"multiselect":false,"name":"diceSprite","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"spr_whiteDice","path":"sprites/spr_whiteDice/spr_whiteDice.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"spr_whiteDice","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

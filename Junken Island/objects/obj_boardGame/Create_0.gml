@@ -99,10 +99,13 @@ global.speedMult = 1.5; //A global speed multipler that speeds up the game.
 
 global.isCameraMoving = false; //Is the camera moving? I dunno.
 
+
 //Loads game if resume button is pressed on main menu
+itemsPreGenerated = false;
 if(instance_exists(obj_loadgame)){
 	if(obj_loadgame.loadSave){
 		if(alarm[0] < 0 and alarm[2] < 0 and alarm[3] < 0) {
+			itemsPreGenerated = true;
 			Load_game();
 			stopTurns = false;
 			global.turnReady = true;
@@ -112,3 +115,36 @@ if(instance_exists(obj_loadgame)){
 	}
 	instance_destroy(obj_loadgame)
 }
+
+#region Adding items to board. Also used in UE[2].
+//clamp.
+if(!itemsPreGenerated) {
+	maxItemsOnBoard = clamp(maxItemsOnBoard, 0, global.numberOfSquares);
+	//Array representation of where each item is on the board.
+	global.itemsOnBoard = array_create(maxItemsOnBoard,[0,0]);
+	kValues = scr_getUniqueNumbers(maxItemsOnBoard,0,global.numberOfSquares);
+	for(var i = 0; i < maxItemsOnBoard; i++) {
+		global.itemsOnBoard[i] = [kValues[i],irandom_range(0,3)];
+		instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
+			boardPosition : global.itemsOnBoard[i][0],
+			itemNumber : global.itemsOnBoard[i][1]
+		});
+	}
+	itemsPreGenerated = false;
+}
+
+array_sort(global.itemsOnBoard, function(current, next)
+{
+    return current[0] - next[0];
+});
+
+
+for(var i = 0; i < array_length(global.itemsOnBoard); i++) {
+	instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
+		boardPosition : global.itemsOnBoard[i][0],
+		itemNumber : global.itemsOnBoard[i][1]
+	});
+	show_debug_message("Space "+string(global.itemsOnBoard[i][0])+" has item "+string(global.itemsOnBoard[i][1]));
+}
+
+#endregion

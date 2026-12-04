@@ -8,6 +8,7 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gateBase","path":"objects/obj_gateBase/obj_gateBase.yy",},"propertyId":{"name":"gateNumber","path":"objects/obj_gateBase/obj_gateBase.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gateBase","path":"objects/obj_gateBase/obj_gateBase.yy",},"propertyId":{"name":"gateRollSucceed","path":"objects/obj_gateBase/obj_gateBase.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"6",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gateBase","path":"objects/obj_gateBase/obj_gateBase.yy",},"propertyId":{"name":"timeForGateToOpen","path":"objects/obj_gateBase/obj_gateBase.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"120",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_gateBase","path":"objects/obj_gateBase/obj_gateBase.yy",},"propertyId":{"name":"directionvar","path":"objects/obj_gateBase/obj_gateBase.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"-225",},
   ],
   "parent":{
     "name":"Gates",

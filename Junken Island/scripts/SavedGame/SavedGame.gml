@@ -6,7 +6,8 @@ function Saving_game() {
 			currentPlayerTurn: global.playerTurn,
 			maxPlayersHealth: global.maxPlayerHealth,
 			playerWeights: global.playerWeights,
-			gameSpeed: global.speedMult
+			gameSpeed: global.speedMult,
+			itemsOnBoard: global.itemsOnBoard
 		}
 		
 		//Create a saved file type ofjson
@@ -57,6 +58,7 @@ function Load_game() {
 		global.maxPlayerHealth = dataLoad.maxPlayersHealth;
 		global.speedMult = dataLoad.gameSpeed;
 		global.movePlayersBack = true;
+		global.itemsOnBoard = dataLoad.itemsOnBoard;
 		
 		show_debug_message("Loaded the Game")
 	}

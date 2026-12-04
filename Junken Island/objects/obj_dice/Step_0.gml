@@ -2,7 +2,7 @@
 
 //If spinning isn't done, continously call the alarm.
 if(spinFinal == false) {
-	sprite_index = Dice;
+	sprite_index = diceSprite;
 	if(alarm[0] <= 0) {
 		alarm[0] = 5;
 	}
