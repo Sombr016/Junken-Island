@@ -20,7 +20,7 @@ if(doOverlapCheck) {
 	for (var i = 0; i < array_length(global.playerTilePositions); i++) {
 		for (var k = 0; k < array_length(global.playerTilePositions); k++) {
 			if(global.playerTilePositions[i] != 0) {
-				if(global.playerTilePositions[i] == global.playerTilePositions[k] && (i != k) && (alarm[0] > 0)) { //Overlap check
+				if(global.playerTilePositions[i] == global.playerTilePositions[k] && (i != k)) { //Overlap check
 					//Hey, stop those turns immediately!
 					global.turnReady = false;
 					stopTurns = true;

@@ -1,5 +1,7 @@
-for(var i = 0; i < array_length(global.playerTilePositions); i++) {
-	if(global.playerTilePositions[i] == boardPosition) {
-		instance_destroy();
-	}
+if(alarm[0] < 0) {
+	alarm[0] = 5;
+}
+
+if(image_alpha < 1) {
+	image_alpha = image_alpha + 0.05;
 }

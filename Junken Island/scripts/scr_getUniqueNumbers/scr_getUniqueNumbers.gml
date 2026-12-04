@@ -8,6 +8,7 @@ function scr_getUniqueNumbers(n, min, max){
     var unique, num;
     if( max - min < n){
         show_debug_message("Not enough unique numbers to choose from.");
+		n = max - min - 1;
     }
     repeat( n){
         do{

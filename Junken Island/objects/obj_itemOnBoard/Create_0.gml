@@ -23,7 +23,11 @@ switch(itemNumber) {
 		image_xscale = 0.5;
 		image_yscale = 0.5;
 		break;
+	default:
+		instance_destroy();
 }
 
 x = path_get_point_x(boardPathReference,boardPosition);
 y = path_get_point_y(boardPathReference,boardPosition);
+
+image_alpha = 0;

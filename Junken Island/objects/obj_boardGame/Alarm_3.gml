@@ -1,5 +1,12 @@
 ///@description Some breathing room before the game restarts.
 
+for(var i = 0; i < maxItemsOnBoard; i++) {
+	instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
+		boardPosition : global.itemsOnBoard[i][0],
+		itemNumber : global.itemsOnBoard[i][1]
+	});
+}
+	
 stopTurns = false;
 global.turnReady = true;
 immediatelyStartTurn = true;

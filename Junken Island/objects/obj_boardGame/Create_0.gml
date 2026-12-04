@@ -111,6 +111,7 @@ if(instance_exists(obj_loadgame)){
 			global.turnReady = true;
 			gameWon = false;
 			playerWon = -1;
+			alarm[5] = 5;
 		}
 	}
 	instance_destroy(obj_loadgame)
@@ -122,7 +123,7 @@ if(!itemsPreGenerated) {
 	maxItemsOnBoard = clamp(maxItemsOnBoard, 0, global.numberOfSquares);
 	//Array representation of where each item is on the board.
 	global.itemsOnBoard = array_create(maxItemsOnBoard,[0,0]);
-	kValues = scr_getUniqueNumbers(maxItemsOnBoard,0,global.numberOfSquares);
+	kValues = scr_getUniqueNumbers(maxItemsOnBoard,firstItemAppearance,lastItemAppearance);
 	for(var i = 0; i < maxItemsOnBoard; i++) {
 		global.itemsOnBoard[i] = [kValues[i],irandom_range(0,3)];
 		instance_create_layer(x,y,"Instances",obj_itemOnBoard, {

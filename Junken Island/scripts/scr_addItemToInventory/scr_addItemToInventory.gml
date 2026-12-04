@@ -1,3 +1,7 @@
+//Slot 0: Weighed Die
+//Slot 1: Cursed Die
+//Slot 2: Spring Board
+//Slot 3: Wind Gust
 function scr_addItemToInventory(playerNum,itemToAdd){
 	switch(playerNum) {
 		case 1:
