@@ -41,7 +41,7 @@
     {"$GMObjectProperty":"v2","%Name":"pathReference","filters":[
         "GMPath",
       ],"listItems":[],"multiselect":false,"name":"pathReference","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"BoardPath2","path":"paths/BoardPath2/BoardPath2.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"BoardPath2","varType":5,},
-    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"debug","filters":[],"listItems":[],"multiselect":false,"name":"debug","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"player_color","filters":[],"listItems":[],"multiselect":false,"name":"player_color","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"$FF00EB00","varType":7,},
     {"$GMObjectProperty":"v2","%Name":"isPlayer","filters":[],"listItems":[],"multiselect":false,"name":"isPlayer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"idle_sprite","filters":[

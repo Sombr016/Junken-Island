@@ -47,7 +47,6 @@ global.gatesPosition = [14,28,42];
 
 
 
-
 #region //Battle Room Globals and timings.
 goingToBRTimer = 90; //The amount of time that alarm[2] needs before going to the BattleRoom.
 
@@ -113,6 +112,9 @@ if(instance_exists(obj_loadgame)){
 			playerWon = -1;
 			alarm[5] = 5;
 		}
+		if(instance_exists(obj_blackScreen)) {
+			obj_blackScreen.opacity = 1+ obj_blackScreen.opacityRate*20;
+		}
 	}
 	instance_destroy(obj_loadgame)
 }
@@ -148,4 +150,12 @@ for(var i = 0; i < array_length(global.itemsOnBoard); i++) {
 	show_debug_message("Space "+string(global.itemsOnBoard[i][0])+" has item "+string(global.itemsOnBoard[i][1]));
 }
 
+#endregion
+
+#region Black Screen stuff.
+if(instance_exists(obj_blackScreen)) {
+	obj_blackScreen.blackScreen = false;
+	obj_blackScreen.animation = "fade";
+	obj_blackScreen.opacityRate = obj_blackScreen.opacityRate * global.speedMult;
+}
 #endregion
