@@ -27,3 +27,7 @@ if(turnRequested && !stopTurns && !global.isCameraMoving) {
 if(alarm[1] < 0) {
 	alarm[1] = 15;
 }
+
+if(room == MainMenu) {
+	instance_destroy()
+}

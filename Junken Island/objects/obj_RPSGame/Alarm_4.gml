@@ -21,4 +21,9 @@ if(instance_exists(obj_blackScreen)) {
 	obj_blackScreen.opacity = 1.5;
 	obj_blackScreen.blackScreen = false;
 }
-room_goto(BoardRoom);
+if(global.isTutorial) {
+room_goto(TutorialRoom);
+}
+else {
+	room_goto(BoardRoom);
+}

@@ -31,17 +31,27 @@ displayTurnText = true; // A flag to display which player's turn it is.
 
 global.playerTilePositions = array_create(players,0); //An array of all player positions.
 
+if(global.isTutorial) {
+	global.numberOfSquares = 10;
+}
+else {
 global.numberOfSquares = 43; //The amount of squares that are on the board.
+}
 
 #endregion
 
 #region //Gate Logic.
 
-
+if(!global.isTutorial) {
+	
 global.gatesActive = [true,true,true] //Gates for each part of the board. As of 11/12, non-functional.
 
 global.gatesPosition = [14,28,42];
-
+}
+else{
+	global.gatesActive = [];
+	global.gatesPosition = [];
+}
 #endregion
 
 
@@ -121,33 +131,55 @@ if(instance_exists(obj_loadgame)){
 
 #region Adding items to board. Also used in UE[2].
 //clamp.
-if(!itemsPreGenerated) {
-	maxItemsOnBoard = clamp(maxItemsOnBoard, 0, global.numberOfSquares);
-	//Array representation of where each item is on the board.
-	global.itemsOnBoard = array_create(maxItemsOnBoard,[0,0]);
-	kValues = scr_getUniqueNumbers(maxItemsOnBoard,firstItemAppearance,lastItemAppearance);
-	for(var i = 0; i < maxItemsOnBoard; i++) {
-		global.itemsOnBoard[i] = [kValues[i],irandom_range(0,3)];
+if(!global.isTutorial) {
+	if(!itemsPreGenerated) {
+		maxItemsOnBoard = clamp(maxItemsOnBoard, 0, global.numberOfSquares);
+		//Array representation of where each item is on the board.
+		global.itemsOnBoard = array_create(maxItemsOnBoard,[0,0]);
+		kValues = scr_getUniqueNumbers(maxItemsOnBoard,firstItemAppearance,lastItemAppearance);
+		for(var i = 0; i < maxItemsOnBoard; i++) {
+			global.itemsOnBoard[i] = [kValues[i],irandom_range(0,3)];
+			instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
+				boardPosition : global.itemsOnBoard[i][0],
+				itemNumber : global.itemsOnBoard[i][1]
+			});
+		}
+		itemsPreGenerated = false;
+	}
+
+	array_sort(global.itemsOnBoard, function(current, next)
+	{
+	    return current[0] - next[0];
+	});
+
+
+	for(var i = 0; i < array_length(global.itemsOnBoard); i++) {
 		instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
 			boardPosition : global.itemsOnBoard[i][0],
 			itemNumber : global.itemsOnBoard[i][1]
 		});
+		show_debug_message("Space "+string(global.itemsOnBoard[i][0])+" has item "+string(global.itemsOnBoard[i][1]));
 	}
-	itemsPreGenerated = false;
 }
-
-array_sort(global.itemsOnBoard, function(current, next)
-{
-    return current[0] - next[0];
-});
-
-
-for(var i = 0; i < array_length(global.itemsOnBoard); i++) {
-	instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
-		boardPosition : global.itemsOnBoard[i][0],
-		itemNumber : global.itemsOnBoard[i][1]
+else {
+	if(!itemsPreGenerated) {
+		maxItemsOnBoard = clamp(maxItemsOnBoard, 0, global.numberOfSquares);
+		maxItemsOnBoard = 4;
+		//Array representation of where each item is on the board.
+		global.itemsOnBoard = [[4,1],[4,2],[4,3],[4,0]];
+		for(var i = 0; i < maxItemsOnBoard; i++) {
+			instance_create_layer(x,y,"Instances",obj_itemOnBoard, {
+				boardPosition : global.itemsOnBoard[i][0],
+				itemNumber : global.itemsOnBoard[i][1],
+				boardPathReference : TutorialPath
+			});
+		}
+		itemsPreGenerated = false;
+	}
+	array_sort(global.itemsOnBoard, function(current, next)
+	{
+	    return current[0] - next[0];
 	});
-	show_debug_message("Space "+string(global.itemsOnBoard[i][0])+" has item "+string(global.itemsOnBoard[i][1]));
 }
 
 #endregion
@@ -159,3 +191,13 @@ if(instance_exists(obj_blackScreen)) {
 	obj_blackScreen.opacityRate = obj_blackScreen.opacityRate * global.speedMult;
 }
 #endregion
+
+
+#region Tutorial Edge Cases
+if(global.isTutorial) {
+	global.isNextDieWeighed = true;
+	global.weighedDieWeights = [0,0,0,1,0,0];
+	global.whosCursed = [false,true,false,false];
+	global.cursedWeights = [0,0,0,1,0,0];
+	global.playerWeights[1] = [0,1,0];
+}

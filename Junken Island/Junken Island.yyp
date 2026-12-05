@@ -50,7 +50,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Junken Island",
   "resources":[
@@ -98,6 +98,7 @@
     {"id":{"name":"obj_space","path":"objects/obj_space/obj_space.yy",},},
     {"id":{"name":"obj_startButton","path":"objects/obj_startButton/obj_startButton.yy",},},
     {"id":{"name":"obj_startSpace","path":"objects/obj_startSpace/obj_startSpace.yy",},},
+    {"id":{"name":"obj_tutorialButton","path":"objects/obj_tutorialButton/obj_tutorialButton.yy",},},
     {"id":{"name":"BoardPath","path":"paths/BoardPath/BoardPath.yy",},},
     {"id":{"name":"BoardPath2","path":"paths/BoardPath2/BoardPath2.yy",},},
     {"id":{"name":"TutorialPath","path":"paths/TutorialPath/TutorialPath.yy",},},

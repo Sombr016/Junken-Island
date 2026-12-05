@@ -45,3 +45,8 @@ else {
 }
 
 #endregion
+
+if(room == MainMenu) {
+	global.isTutorial = false;
+	instance_destroy();
+}

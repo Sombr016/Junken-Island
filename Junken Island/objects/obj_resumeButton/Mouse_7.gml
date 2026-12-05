@@ -1,3 +1,4 @@
+global.isTutorial = false;
 if(instance_exists(obj_blackScreen)) {
 	obj_loadgame.loadSave = true
 	obj_blackScreen.blackScreen = 1;

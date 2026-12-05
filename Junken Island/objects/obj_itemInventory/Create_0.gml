@@ -15,7 +15,6 @@ GUIErrorMessage = "";
 
 
 
-
 #region Inventory Text.
 debugTextX = 20;
 debugTextY = display_get_gui_height()/3
