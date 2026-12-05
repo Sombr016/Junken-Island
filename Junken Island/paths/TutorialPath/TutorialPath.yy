@@ -1,0 +1,25 @@
+{
+  "$GMPath":"",
+  "%Name":"TutorialPath",
+  "closed":false,
+  "kind":0,
+  "name":"TutorialPath",
+  "parent":{
+    "name":"Paths",
+    "path":"folders/Paths.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":256.0,"y":704.0,},
+    {"speed":100.0,"x":416.0,"y":704.0,},
+    {"speed":100.0,"x":608.0,"y":704.0,},
+    {"speed":100.0,"x":768.0,"y":704.0,},
+    {"speed":100.0,"x":992.0,"y":704.0,},
+    {"speed":100.0,"x":1184.0,"y":704.0,},
+    {"speed":100.0,"x":1376.0,"y":704.0,},
+    {"speed":100.0,"x":1568.0,"y":704.0,},
+    {"speed":100.0,"x":1792.0,"y":704.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

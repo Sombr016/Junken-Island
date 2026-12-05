@@ -16,3 +16,7 @@ if(keyboard_check_pressed(vk_left)) {
 if(keyboard_check_pressed(vk_right)) {
 	AIResponseLow++;
 }
+
+if(keyboard_check_pressed(ord("B"))) {
+	debug = !debug;
+}
