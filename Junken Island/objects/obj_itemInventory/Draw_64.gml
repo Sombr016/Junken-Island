@@ -1,9 +1,9 @@
 ///@description Draws the Inventory in a text format.
-if(showInventory) {
+if(showInventory == true) {
 	draw_set_halign(fa_left);
 	draw_set_halign(fa_left);
 	draw_set_color(c_white);
-	show_debug_message("OPEN!!");
+	//show_debug_message("OPEN!!");
 	//Displays all items in the current player's inventory.
 	if(ds_list_size(currentPlayerInventory) > 0) {
 		//Draws inventory background.

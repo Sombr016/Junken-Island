@@ -50,3 +50,7 @@ if(room == MainMenu) {
 	global.isTutorial = false;
 	instance_destroy();
 }
+if(room == BattleRoom) {
+	showInventory = false;
+}
+visible = true;

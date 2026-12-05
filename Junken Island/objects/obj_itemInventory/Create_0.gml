@@ -13,7 +13,7 @@ currentPlayerInventory = player1Inventory;
 //If this string isn't "", then there is an error to display in the inventory GUI.
 GUIErrorMessage = "";
 
-
+visible = true;
 
 #region Inventory Text.
 debugTextX = 20;
