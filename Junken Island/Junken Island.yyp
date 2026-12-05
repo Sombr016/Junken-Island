@@ -57,6 +57,7 @@
     {"id":{"name":"ButtonFont","path":"fonts/ButtonFont/ButtonFont.yy",},},
     {"id":{"name":"ItemDescriptionFont","path":"fonts/ItemDescriptionFont/ItemDescriptionFont.yy",},},
     {"id":{"name":"ItemTitleFont","path":"fonts/ItemTitleFont/ItemTitleFont.yy",},},
+    {"id":{"name":"MiscFont","path":"fonts/MiscFont/MiscFont.yy",},},
     {"id":{"name":"TurnTextFont","path":"fonts/TurnTextFont/TurnTextFont.yy",},},
     {"id":{"name":"obj_addItemDEBUG","path":"objects/obj_addItemDEBUG/obj_addItemDEBUG.yy",},},
     {"id":{"name":"obj_battleMusic","path":"objects/obj_battleMusic/obj_battleMusic.yy",},},

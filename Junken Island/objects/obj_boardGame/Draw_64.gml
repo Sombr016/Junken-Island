@@ -34,7 +34,13 @@ if(debug) {
 	"Alarm[0]: "+string(alarm[0])+
 	" Alarm[2]: "+string(alarm[2])+
 	" Alarm[3]: "+string(alarm[3]));
-	draw_set_halign(fa_center);
-	draw_text(display_get_gui_width()/2,display_get_gui_height()/20,
-	"Global Speed Factor: "+string(global.speedMult));
 }
+var prevText = draw_get_font();
+draw_set_font(MiscFont);
+draw_set_halign(fa_center);
+draw_text(display_get_gui_width()/2,display_get_gui_height()/40,
+"Global Speed Factor: "+string(global.speedMult));
+draw_text_transformed(display_get_gui_width()/2,display_get_gui_height()/40+20,
+"Press alt + 9 and alt + 0 to decrease or increase the multiplier.",
+0.75,0.75,0);
+draw_set_font(prevText);
