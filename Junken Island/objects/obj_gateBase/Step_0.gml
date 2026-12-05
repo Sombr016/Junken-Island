@@ -13,6 +13,9 @@ if(!global.gatesActive[gateNumber-1]) {
 	//image_alpha = 0.1;
 }
 else {
+	if(currGateState == gateState.open) {
+		currGateState = gateState.closed
+	}
 	//currGateState = gateState.closed;
 	//image_alpha = 0.9;
 }

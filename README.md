@@ -57,6 +57,15 @@ Alt+E: Restarts the room.
 
 Alt+U: Restarts the game.
 
+ALT+9: Slows down the game.
+
+ALT+0: Speeds up the game.
+
+ALT [J,K,L]: Toggles Gates 1, 2, and 3.
+
+CTRL + ALT + Y: Toggles the "give items" button.
+
+Alt + B: Turns on debug mode.
 
 ### IN RPS BATTLE:
 -Ctrl up+ctrl down increase/decrease player 1's health.
@@ -67,6 +76,7 @@ Alt+U: Restarts the game.
 
 -Alt left+Alt Right decrease/increase AI's highest response time. 
 
+-Ctrl + B: Turns on debug mode.
 
 ## Assets
 Art by Kourtney Gray-Ford
