@@ -15,4 +15,10 @@ if(instance_exists(obj_boardGame)) {
 		alarm[3] = other.startGameAgainTimer*(1/global.speedMult);
 	}
 }
+//BLACKSCREEN NONSENSE
+if(instance_exists(obj_blackScreen)) {
+	obj_blackScreen.animation = "fade";
+	obj_blackScreen.opacity = 1.5;
+	obj_blackScreen.blackScreen = false;
+}
 room_goto(BoardRoom);

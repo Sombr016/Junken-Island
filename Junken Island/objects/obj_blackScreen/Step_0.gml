@@ -51,13 +51,25 @@ if(startAnimation) {
 	}
 	if(animation == "slideUp") {
 		if(blackScreen) {
-			if(yUp <= display_get_gui_height()) {
+			if(yUp > 0) {
 				yUp = yUp - movingRate;
 			}
 		}
 		else{
-			if(yUp > 0) {
+			if(yUp < display_get_gui_height()) {
 				yUp = yUp + movingRate;
+			}
+		}
+	}
+	if(animation == "slideDown") {
+		if(blackScreen) {
+			if(yUp < 0) {
+				yUp = yUp + movingRate;
+			}
+		}
+		else{
+			if(yUp >= display_get_gui_height()) {
+				yUp = yUp - movingRate;
 			}
 		}
 	}

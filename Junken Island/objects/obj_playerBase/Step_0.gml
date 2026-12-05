@@ -1,6 +1,7 @@
 //Checks if there are positions to move on the board. If so, then move.
 if(positionsToMove != 0) {
 	if(scr_isPlayerAtGate(playerBoardPosition,array_length(global.gatesActive)) == 0) {
+		global.isPlayerMoving = false;
 		playerBoardPosition += sign(positionsToMove)
 		playerBoardPosition = clamp(playerBoardPosition,0,global.numberOfSquares);
 		//show_debug_message(desiredPosition);
@@ -20,6 +21,7 @@ if(positionsToMove != 0) {
 			event_user(2);
 			if(instance_exists(obj_boardGame)) {
 				obj_boardGame.turnRequested = true;
+				global.isPlayerMoving = false;
 			}
 		}
 	}

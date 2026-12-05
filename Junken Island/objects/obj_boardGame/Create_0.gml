@@ -95,7 +95,7 @@ global.weighedDieWeights = [0,0,0,0.5,0.3,0.2];
 //Misc variables that don't fit in any of these regions.
 global.speedMult = 1.5; //A global speed multipler that speeds up the game.
 
-
+global.isPlayerMoving = false;
 global.isCameraMoving = false; //Is the camera moving? I dunno.
 
 

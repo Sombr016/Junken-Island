@@ -12,6 +12,7 @@ if RPSDecisions[1] == "Paper" && RPSDecisions[0] == "Rock" { playersHealth[0]--;
 if RPSDecisions[1] == "Scissors" && RPSDecisions[0] == "Paper" { playersHealth[0]--; }
 
 
+#region changing weights
 if (!battlePlayer1.isPlayer) {
 	switch(RPSDecisions[1]) {
 		case "Rock":
@@ -55,6 +56,7 @@ if (!battlePlayer2.isPlayer) {
 	}
 }
 
+#endregion
 //If player1's health reaches zero, then stop the RPS game, move back the player a set amount of tiles, and start the transition alarm (alarm[4])
 //between the two different boards (RPSFightRoom->BoardGame)
 if(playersHealth[0] == 0) {
@@ -74,17 +76,27 @@ else if(playersHealth[1] == 0) {
 	alarm[4] = 50*(1/global.speedMult);
 }
 
+if(playersHealth[1] == 0 or playersHealth[0] == 0) {
+	if(instance_exists(obj_blackScreen)) {
+		obj_blackScreen.animation = "doorOpen";
+		obj_blackScreen.blackScreen = true;
+		obj_blackScreen.xLeft = display_get_gui_width()/2+50*global.speedMult;
+		obj_blackScreen.xRight = display_get_gui_width()/2+50*global.speedMult;
+		obj_blackScreen.opacity = 1;
+		obj_blackScreen.movingRate = obj_blackScreen.movingRate * global.speedMult;
+	}
+}
 //If the game is still going, then redisplay the player buttons.
 if(isInRPS) {
 	if(global.RPSisPlayer[0]) {
-		rockButton1 = instance_create_layer(0,20, "Instances",obj_Rock);
-		paperButton1 = instance_create_layer(200,20, "Instances",obj_Paper);
-		scissorsButton1 = instance_create_layer(400,20, "Instances",obj_Scissors);
+		rockButton1 = instance_create_layer(buttonStartX,buttonStartY1, "Instances",obj_Rock);
+		paperButton1 = instance_create_layer(buttonStartX+200,buttonStartY1, "Instances",obj_Paper);
+		scissorsButton1 = instance_create_layer(buttonStartX+400,buttonStartY1, "Instances",obj_Scissors);
 	}
 	if(global.RPSisPlayer[1]) {
-		rockButton2 = instance_create_layer(800,20, "Instances",obj_Rock);
-		paperButton2 = instance_create_layer(1000,20, "Instances",obj_Paper);
-		scissorsButton2 = instance_create_layer(1200,20, "Instances",obj_Scissors);
+		rockButton2 = instance_create_layer(buttonStartX,buttonStartY2, "Instances",obj_Rock);
+		paperButton2 = instance_create_layer(buttonStartX+200,buttonStartY2, "Instances",obj_Paper);
+		scissorsButton2 = instance_create_layer(buttonStartX+400,buttonStartY2, "Instances",obj_Scissors);
 	}
 }
 

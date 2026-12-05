@@ -26,6 +26,9 @@ playerPosition = [[battlePlayer1.x,battlePlayer1.y],[battlePlayer2.x,battlePlaye
 //A flag as to whether or not to print the RPS sprites.
 revealDecisions = false;
 
+buttonStartX = display_get_gui_width()/2-300;
+buttonStartY1 = display_get_gui_height()/2-300;
+buttonStartY2 = display_get_gui_height()/2+300;
 
 
 //Sets each BP's player Number, as well as setting the isPlayer flag.
@@ -49,14 +52,14 @@ if(debug) {
 
 //Creates the buttons for the respective player to press.
 if(global.RPSisPlayer[0]) {
-	rockButton1 = instance_create_layer(0,20, "Instances",obj_Rock);
-	paperButton1 = instance_create_layer(200,20, "Instances",obj_Paper);
-	scissorsButton1 = instance_create_layer(400,20, "Instances",obj_Scissors);
+	rockButton1 = instance_create_layer(buttonStartX,buttonStartY1, "Instances",obj_Rock);
+	paperButton1 = instance_create_layer(buttonStartX+200,buttonStartY1, "Instances",obj_Paper);
+	scissorsButton1 = instance_create_layer(buttonStartX+400,buttonStartY1, "Instances",obj_Scissors);
 }
 if(global.RPSisPlayer[1]) {
-	rockButton2 = instance_create_layer(800,20, "Instances",obj_Rock);
-	paperButton2 = instance_create_layer(1000,20, "Instances",obj_Paper);
-	scissorsButton2 = instance_create_layer(1200,20, "Instances",obj_Scissors);
+	rockButton2 = instance_create_layer(buttonStartX,buttonStartY1, "Instances",obj_Rock);
+	paperButton2 = instance_create_layer(buttonStartX+200,buttonStartY1, "Instances",obj_Paper);
+	scissorsButton2 = instance_create_layer(buttonStartX+400,buttonStartY1, "Instances",obj_Scissors);
 }
 
 
