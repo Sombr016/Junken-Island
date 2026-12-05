@@ -65,6 +65,7 @@
     {"id":{"name":"obj_boardMusic","path":"objects/obj_boardMusic/obj_boardMusic.yy",},},
     {"id":{"name":"obj_borderlessFullscreen","path":"objects/obj_borderlessFullscreen/obj_borderlessFullscreen.yy",},},
     {"id":{"name":"obj_camera","path":"objects/obj_camera/obj_camera.yy",},},
+    {"id":{"name":"obj_creditsButton","path":"objects/obj_creditsButton/obj_creditsButton.yy",},},
     {"id":{"name":"obj_dice","path":"objects/obj_dice/obj_dice.yy",},},
     {"id":{"name":"obj_endSpace","path":"objects/obj_endSpace/obj_endSpace.yy",},},
     {"id":{"name":"obj_gate1","path":"objects/obj_gate1/obj_gate1.yy",},},

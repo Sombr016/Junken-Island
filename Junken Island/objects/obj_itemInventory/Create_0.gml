@@ -17,7 +17,7 @@ visible = true;
 
 #region Inventory Text.
 debugTextX = 20;
-debugTextY = display_get_gui_height()/3
+debugTextY = display_get_gui_height()/3+20
 spaceBetweenText = 50;
 
 #endregion
@@ -69,22 +69,22 @@ confirmUseItem = 0;
 allItems = [
 	{
 		name: "Weighed Die",
-		description: "A weighed die that increases the chance to roll a higher number on the die.",
+		description: "A weighed die that only rolls 4, 5, and 6.",
 		targetsOthers : false
 	},
 	{
 		name: "Cursed Die",
-		description: "A weighed die that decreases the chance to roll a higher number on the die",
+		description: "A weighed die that curses another player to roll 1, 2, or 3.",
 		targetsOthers : true
 	},
 	{
 		name : "Spring Board",
-		description: "A spring board that moves the player up a few squares.",
+		description: "A spring board that moves the player up 4 squares.",
 		targetsOthers : false
 	},
 	{
 		name : "Wind Gust",
-		description: "An unfortunate wind gust that pushes a targeted player back a few squares.",
+		description: "An unfortunate wind gust that pushes a targeted player back 4 squares.",
 		targetsOthers : true
 	}
 ];

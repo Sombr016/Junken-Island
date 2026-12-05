@@ -9,9 +9,11 @@ if(showInventory == true) {
 		//Draws inventory background.
 		draw_set_alpha(inventoryBackgroundOpacity)
 		draw_set_color(inventoryBackgroundColor)
-		draw_rectangle(debugTextX,(debugTextY - 10),700,(debugTextY + ds_list_size(currentPlayerInventory)*spaceBetweenText),false)
+		draw_rectangle(debugTextX,(debugTextY - 30),700,(debugTextY + ds_list_size(currentPlayerInventory)*spaceBetweenText),false)
 		draw_set_alpha(1)
 		draw_set_color(c_white);
+		draw_set_font(ItemDescriptionFont);
+		draw_text(debugTextX,debugTextY-22,"Navigate using up and down. Select/deselect with left and right. Confirm Player Target with up/down.")
 		
 		//Draws text for all inventory items.
 		for(var i = 0; i < ds_list_size(currentPlayerInventory); i++) {

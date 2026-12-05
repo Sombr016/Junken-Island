@@ -4,6 +4,6 @@ if(isGray){
 	draw_self();
 	shader_reset();
 	
-} else{
+} else if (!creditsOpen){
 	draw_self()
 }
