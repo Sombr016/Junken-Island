@@ -38,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_startButton",
-    "path":"sprites/spr_startButton/spr_startButton.yy",
+    "name":"spr_tutorialButton",
+    "path":"sprites/spr_tutorialButton/spr_tutorialButton.yy",
   },
   "spriteMaskId":null,
   "visible":true,

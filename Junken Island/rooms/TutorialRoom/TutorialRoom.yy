@@ -24,6 +24,7 @@
     {"name":"inst_351011E1","path":"rooms/TutorialRoom/TutorialRoom.yy",},
     {"name":"inst_453494B9","path":"rooms/TutorialRoom/TutorialRoom.yy",},
     {"name":"inst_316EFA23","path":"rooms/TutorialRoom/TutorialRoom.yy",},
+    {"name":"inst_4C7EA89D","path":"rooms/TutorialRoom/TutorialRoom.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -50,6 +51,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":928.0,"y":352.0,},
         {"$GMRInstance":"v4","%Name":"inst_351011E1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_351011E1","objectId":{"name":"obj_showInventory","path":"objects/obj_showInventory/obj_showInventory.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1120.0,"y":-192.0,},
         {"$GMRInstance":"v4","%Name":"inst_453494B9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_453494B9","objectId":{"name":"obj_addItemDEBUG","path":"objects/obj_addItemDEBUG/obj_addItemDEBUG.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1056.0,"y":-352.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4C7EA89D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4C7EA89D","objectId":{"name":"obj_boardMusic","path":"objects/obj_boardMusic/obj_boardMusic.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":384.0,"y":256.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"boardInstnaces","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_701BC754","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_701BC754","objectId":{"name":"obj_startSpace","path":"objects/obj_startSpace/obj_startSpace.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":704.0,},

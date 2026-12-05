@@ -39,8 +39,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_startButtonHover",
-    "path":"sprites/spr_startButtonHover/spr_startButtonHover.yy",
+    "name":"spr_inventoryButton",
+    "path":"sprites/spr_inventoryButton/spr_inventoryButton.yy",
   },
   "spriteMaskId":null,
   "visible":true,
