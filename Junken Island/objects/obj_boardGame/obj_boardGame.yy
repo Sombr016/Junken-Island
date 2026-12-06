@@ -52,6 +52,7 @@
     {"$GMObjectProperty":"v2","%Name":"maxItemsOnBoard","filters":[],"listItems":[],"multiselect":false,"name":"maxItemsOnBoard","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"20","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"firstItemAppearance","filters":[],"listItems":[],"multiselect":false,"name":"firstItemAppearance","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"2","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"lastItemAppearance","filters":[],"listItems":[],"multiselect":false,"name":"lastItemAppearance","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"39","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"uiVisibility","filters":[],"listItems":[],"multiselect":false,"name":"uiVisibility","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

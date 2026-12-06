@@ -202,4 +202,4 @@ if(global.isTutorial) {
 	global.playerWeights[1] = [0,1,0];
 }
 
-global.UIVisibility = true;
+global.UIVisibility = uiVisibility;
