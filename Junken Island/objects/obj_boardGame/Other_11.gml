@@ -11,7 +11,7 @@ for(var i = 0; i < array_length(global.playerTilePositions); i++) {
 		playerWon = i+1;
 		global.playerWon = playerWon;
 		show_debug_message("obj_boardGame: UE[1] Line 11: "+string(playerWon)+" has won the game!");
-		if(instance_exists(obj_blackScreen)) {
+		if(instance_exists(obj_blackScreen) && !global.isTutorial) {
 			obj_blackScreen.blackScreen = true;
 			obj_blackScreen.animation = "fade";
 			obj_blackScreen.opacity = 0;
