@@ -9,7 +9,18 @@ for(var i = 0; i < array_length(global.playerTilePositions); i++) {
 		global.turnReady = false;
 		gameWon = true;
 		playerWon = i+1;
+		global.playerWon = playerWon;
 		show_debug_message("obj_boardGame: UE[1] Line 11: "+string(playerWon)+" has won the game!");
+		if(instance_exists(obj_blackScreen)) {
+			obj_blackScreen.blackScreen = true;
+			obj_blackScreen.animation = "fade";
+			obj_blackScreen.opacity = 0;
+			//obj_blackScreen.yUp = display_get_gui_height()
+			obj_blackScreen.opacityRate = 0.01;
+			alarm[6] = 100;
+			
+		}
+		global.UIVisibility = false;
 	}
 }
 #endregion

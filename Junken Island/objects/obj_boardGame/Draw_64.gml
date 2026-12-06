@@ -1,5 +1,6 @@
 ///@description Draws text.
-if(gameWon) {
+
+if(gameWon && global.isTutorial) {
 	draw_set_halign(fa_center);
 	draw_set_valign(fa_middle);
 	draw_set_color(c_white)
@@ -38,14 +39,14 @@ if(debug) {
 	"Player Collision: "+string(doOverlapCheck));
 }
 if(global.UIVisibility) {
-	var prevText = draw_get_font();
-	draw_set_font(MiscFont);
-	draw_set_halign(fa_center);
-	draw_set_color(c_white);
-	draw_text(display_get_gui_width()/2,display_get_gui_height()/40,
-	"Global Speed Factor: "+string(global.speedMult));
-	draw_text_transformed(display_get_gui_width()/2,display_get_gui_height()/40+20,
-	"Press alt + 9 and alt + 0 to decrease or increase the multiplier.",
-	0.75,0.75,0);
-	draw_set_font(prevText);
+var prevText = draw_get_font();
+draw_set_font(MiscFont);
+draw_set_halign(fa_center);
+draw_set_color(c_white);
+draw_text(display_get_gui_width()/2,display_get_gui_height()/40,
+"Global Speed Factor: "+string(global.speedMult));
+draw_text_transformed(display_get_gui_width()/2,display_get_gui_height()/40+20,
+"Press alt + 9 and alt + 0 to decrease or increase the multiplier.",
+0.75,0.75,0);
+draw_set_font(prevText);
 }

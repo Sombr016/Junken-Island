@@ -108,7 +108,7 @@ global.speedMult = 1.5; //A global speed multipler that speeds up the game.
 global.isPlayerMoving = false;
 global.isCameraMoving = false; //Is the camera moving? I dunno.
 
-
+global.playerWon = -1;
 //Loads game if resume button is pressed on main menu
 itemsPreGenerated = false;
 if(instance_exists(obj_loadgame)){

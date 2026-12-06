@@ -8,8 +8,8 @@
   "name":"obj_menuMusic",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Music",
+    "path":"folders/Objects/Music.yy",
   },
   "parentObjectId":null,
   "persistent":false,
