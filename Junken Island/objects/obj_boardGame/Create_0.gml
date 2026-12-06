@@ -32,7 +32,7 @@ displayTurnText = true; // A flag to display which player's turn it is.
 global.playerTilePositions = array_create(players,0); //An array of all player positions.
 
 if(global.isTutorial) {
-	global.numberOfSquares = 10;
+	global.numberOfSquares = 9;
 }
 else {
 global.numberOfSquares = 43; //The amount of squares that are on the board.

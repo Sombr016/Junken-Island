@@ -2,6 +2,9 @@
 ///@param INT playerBoardPosition -  An integer representation of a player's board position.
 ///@param INT numOfGates -  How many gates are in the game.
 function scr_isPlayerAtGate(playerBoardPosition,numOfGates){
+	if(array_length(global.gatesActive) < 1) {
+		return 0;
+	}
 	if(numOfGates <= 0) {
 		return 0;
 	}
