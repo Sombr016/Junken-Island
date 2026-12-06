@@ -7,6 +7,7 @@ playerBoardPosition = clamp(playerBoardPosition,0,global.numberOfSquares);
 //targetY = path_get_point_y(pathReference,playerBoardPosition);
 x = path_get_point_x(pathReference,playerBoardPosition);
 y = path_get_point_y(pathReference,playerBoardPosition);
+event_user(2);
 
 /*
 if(abs(x-targetX) > 1 and abs(y-targetY) > 1) {

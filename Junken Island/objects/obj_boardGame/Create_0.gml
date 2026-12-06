@@ -201,3 +201,5 @@ if(global.isTutorial) {
 	global.cursedWeights = [0,0,0,1,0,0];
 	global.playerWeights[1] = [0,1,0];
 }
+
+global.UIVisibility = true;

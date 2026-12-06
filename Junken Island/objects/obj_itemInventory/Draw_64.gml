@@ -3,6 +3,7 @@ if(showInventory == true) {
 	draw_set_halign(fa_left);
 	draw_set_halign(fa_left);
 	draw_set_color(c_white);
+	var prevFont1 = draw_get_font();
 	//show_debug_message("OPEN!!");
 	//Displays all items in the current player's inventory.
 	if(ds_list_size(currentPlayerInventory) > 0) {
@@ -94,6 +95,7 @@ if(showInventory == true) {
 	else {
 		draw_text(debugTextX,debugTextY,"No items in inventory.");
 	}
+	draw_set_font(prevFont1);
 }
 	
 if(debug) {
